@@ -1,0 +1,20 @@
+# ---- patient-level data: NEVER publish (red line) ----
+*.csv
+*.sas7bdat
+*.dta
+数据/
+data/
+
+# ---- local environment ----
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# ---- local run artefacts ----
+.streamlit/secrets.toml
+streamlit_log.txt
+*.log
+*.err
+.DS_Store
