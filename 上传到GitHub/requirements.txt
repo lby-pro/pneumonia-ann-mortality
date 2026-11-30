@@ -1,0 +1,10 @@
+# Pinned to the environment the model was trained in.
+# scikit-learn MUST match exactly, otherwise the pickled MLPClassifier cannot be
+# unpickled (or silently changes behaviour).
+scikit-learn==1.7.1
+numpy==2.3.2
+pandas==2.3.1
+scipy==1.16.0
+matplotlib==3.10.8
+shap==0.51.0
+streamlit==1.55.0
